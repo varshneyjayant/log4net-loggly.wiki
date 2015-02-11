@@ -1,5 +1,5 @@
 
-#Version 6.0.0 - beta
+#Version 6.0.1
 
 * Added support to **ThreadStack**
 * Added support to **ThreadContext Properties**
